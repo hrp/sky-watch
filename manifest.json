@@ -1,0 +1,24 @@
+{
+  "name": "Sky Watch · Tactical Display",
+  "short_name": "Sky Watch",
+  "description": "Sunrise, weather, and ISS visible passes for your location",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#000308",
+  "theme_color": "#000308",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' fill='%23000308'/%3E%3Ccircle cx='96' cy='96' r='56' fill='none' stroke='%234dd0ff' stroke-width='3'/%3E%3Ccircle cx='96' cy='96' r='30' fill='none' stroke='%234dd0ff' stroke-width='2'/%3E%3Ccircle cx='96' cy='96' r='6' fill='%234dd0ff'/%3E%3Cpath d='M96 24v40M96 128v40M24 96h40M128 96h40' stroke='%234dd0ff' stroke-width='2'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%23000308'/%3E%3Ccircle cx='256' cy='256' r='150' fill='none' stroke='%234dd0ff' stroke-width='8'/%3E%3Ccircle cx='256' cy='256' r='80' fill='none' stroke='%234dd0ff' stroke-width='5'/%3E%3Ccircle cx='256' cy='256' r='16' fill='%234dd0ff'/%3E%3Cpath d='M256 64v108M256 340v108M64 256h108M340 256h108' stroke='%234dd0ff' stroke-width='5'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
